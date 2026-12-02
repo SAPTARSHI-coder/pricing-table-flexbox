@@ -1,51 +1,57 @@
-# Responsive SaaS Pricing Table (CSS Flexbox)
+<div align="center">
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3 Flexbox](https://img.shields.io/badge/CSS3-Flexbox-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout)
-[![Responsive](https://img.shields.io/badge/Design-Responsive-brightgreen?style=for-the-badge)](https://developer.mozilla.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+# Responsive Three-Tier SaaS Pricing Table
 
-A clean, modern three-tier SaaS pricing component engineered with pure semantic HTML5 and CSS Flexbox. Features highlighted recommended tier cards, smooth hover transitions, and a mobile-first responsive layout.
+**Pure CSS Flexbox Pricing Component with Fluid Mobile Stacking**
 
----
+<p align="center">
+![CSS Flexbox](https://img.shields.io/badge/CSS3-Flexbox-1572B6?style=flat-square&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+</p>
 
-## ✨ Features
-
-- **Pure CSS Flexbox Layout**: Centered card arrangement with adaptive flex wrapping (`display: flex`, `flex-wrap: wrap`, `gap`).
-- **Visual Tier Hierarchy**: Emphasizes the popular/recommended tier using subtle elevation, accent borders, and badge ribbons.
-- **Micro-Interactions**: Smooth scale transforms and box-shadow elevations on card hover.
-- **Zero Dependencies**: Lightweight, framework-free implementation with no JavaScript or third-party libraries required.
-- **Fully Responsive**: Stacks cleanly into a single vertical column on mobile devices while expanding gracefully on desktop displays.
+</div>
 
 ---
 
-## 🚀 Live Preview & Usage
+## Overview
 
-Simply open `index.html` in any modern web browser or embed the cards directly into your existing project:
+A reusable three-tier SaaS pricing comparison layout engineered with **pure CSS Flexbox**, clean typographic hierarchy, and responsive vertical collapse on narrow screens.
+
+## Key Highlights
+
+- **Pure CSS Flexbox Architecture**: Zero JS or framework overhead; cleanly centered viewport alignment.
+- **Mobile-Ready Breakpoints**: Switches seamlessly from horizontal tier cards to stacked mobile cards.
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Core** | HTML5 & Pure CSS3 Flexbox |
+| **Verification** | Pixel-compared against `goal-large.png` |
+
+## Repository Structure
+
+```text
+pricing-table-flexbox/
+├── README.md
+├── goal-large.png
+├── index.html
+├── project_overview.md
+└── solution.html
+```
+
+## Quick Start
 
 ```bash
-# Clone the repository
 git clone https://github.com/SAPTARSHI-coder/pricing-table-flexbox.git
 cd pricing-table-flexbox
-
-# Open in default browser
-start index.html   # Windows
-# or open index.html on macOS
+open index.html
 ```
 
 ---
 
-## 📁 Project Structure
-
-```
-├── index.html            # Semantic markup with inline scoped flexbox styles
-└── project_overview.md   # Architectural breakdown and design decisions
-```
-
----
-
-## 👨‍💻 Author
-
-**Saptarshi Sadhu**  
-- Website: [saptarshisadhu.co.in](https://saptarshisadhu.co.in/)  
-- GitHub: [@SAPTARSHI-coder](https://github.com/SAPTARSHI-coder)
+<div align="center">
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
+</div>
